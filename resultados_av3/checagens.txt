@@ -1,0 +1,12 @@
+OK — 24 partições anuais corretas
+OK — 2022 ausente, não imputado
+OK — Total original conferido com auditoria
+OK — C34 maligno conferido
+OK — C34 com histórico conhecido conferido
+OK — Código 1 não é exposição habitual
+OK — Somente códigos 1–3 na análise principal
+OK — Repetições exatas não aumentam N
+OK — Classificação analítica sem dupla contagem
+OK — Denominadores reconciliados
+OK — OR de tabela sintética = 6
+OK — Ajuste usa subconjunto válido

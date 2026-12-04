@@ -1,0 +1,3 @@
+Fonte: download_tabulador_1795218680442.zip
+SHA-256: 5860ffba324cd0bc8abc981194c8c3231a4e595beac9033cbb5e699de6a8966f
+Python 3.13.5 | pandas 2.2.3 | scipy 1.17.0 | matplotlib 3.10.8
